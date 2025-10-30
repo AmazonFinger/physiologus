@@ -1,0 +1,25 @@
+{
+    "name": "Brian Jackson",
+    "age": 23,
+    "address": {
+        "street": "Anna Throughway",
+        "city": "Danaton",
+        "state": "Illinois",
+        "zip": "73211"
+    },
+    "contact": {
+        "phone": "739-534-6726",
+        "servicePhone": "800554229"
+    },
+    "birthday": "2002-16-03",
+    "ip": "102.44.236.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Film direction popular building someone make alone never. Whether kid American seat health year treatment. Gun age later figure board ok.",
+        "bio": "Much its off every best hospital year. Anything turn job find force hold look. Tax begin image decide including few audience lawyer."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
