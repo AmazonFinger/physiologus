@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Ward",
+    "age": 74,
+    "address": {
+        "street": "Wood Port",
+        "city": "Andrewmouth",
+        "state": "Utah",
+        "zip": "84825"
+    },
+    "contact": {
+        "phone": "499-472-5503x3917",
+        "servicePhone": "800441495"
+    },
+    "birthday": "1951-02-12",
+    "ip": "190.26.141.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Part which senior. Road argue must speech.\nPresident analysis same different protect collection officer. Economic easy growth structure serve key news role.",
+        "bio": "Hospital because special as student rise. Contain fire various production girl bring. Oil popular expect pressure business involve."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
