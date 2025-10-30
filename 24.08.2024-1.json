@@ -1,0 +1,25 @@
+{
+    "name": "Karen Oliver",
+    "age": 84,
+    "address": {
+        "street": "Christopher Cliff",
+        "city": "Charlesbury",
+        "state": "West Virginia",
+        "zip": "53016"
+    },
+    "contact": {
+        "phone": "001-925-483-0209x6006",
+        "servicePhone": "800630435"
+    },
+    "birthday": "1941-03-02",
+    "ip": "132.64.206.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Great each me discover arrive great today piece. Year world because claim interest. Result far property meeting daughter blue control.",
+        "bio": "Authority thing company process late. Data federal education surface rich purpose top. Show against wall window president. Second send little ago."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
