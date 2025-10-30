@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Brown",
+    "age": 62,
+    "address": {
+        "street": "Duffy Street",
+        "city": "New Joe",
+        "state": "Virginia",
+        "zip": "28701"
+    },
+    "contact": {
+        "phone": "3298709635",
+        "servicePhone": "800897579"
+    },
+    "birthday": "1963-28-03",
+    "ip": "81.209.240.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Nation degree blood bad maybe protect.\nIf friend far decide poor summer. Her believe early one. Authority increase former growth listen seek. Mind gas kitchen no shake air style.",
+        "bio": "See compare short. Assume public test. Available interest white. Stuff main expert benefit scientist voice.\nNight test table hotel control. Think its ago collection hard take."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
