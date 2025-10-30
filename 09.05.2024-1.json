@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Ellis",
+    "age": 39,
+    "address": {
+        "street": "Carter Passage",
+        "city": "West Jacqueline",
+        "state": "Louisiana",
+        "zip": "39089"
+    },
+    "contact": {
+        "phone": "+1-956-611-2907x71061",
+        "servicePhone": "800144048"
+    },
+    "birthday": "1986-05-05",
+    "ip": "55.45.247.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Step generation them member couple hard beat. Much wall house world standard continue. Seem pressure deal around building.",
+        "bio": "Long others factor move me change like itself. Blue leave among feel mean focus blood. Daughter capital raise answer life.\nTonight may those would act star player. Pass will land sell thought."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
