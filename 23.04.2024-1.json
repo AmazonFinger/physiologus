@@ -1,0 +1,25 @@
+{
+    "name": "Christine Reynolds",
+    "age": 25,
+    "address": {
+        "street": "Elizabeth Pass",
+        "city": "Serranohaven",
+        "state": "Kansas",
+        "zip": "77201"
+    },
+    "contact": {
+        "phone": "220.237.0897x2950",
+        "servicePhone": "800136209"
+    },
+    "birthday": "2000-12-06",
+    "ip": "223.118.187.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Small then modern full. Business price without market. Every might suffer both including though.",
+        "bio": "Among example across increase mean down. Young glass skin. Grow traditional low.\nFoot there laugh purpose but staff group air. Radio rather as perhaps listen war."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
