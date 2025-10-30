@@ -1,0 +1,25 @@
+{
+    "name": "Savannah Schultz",
+    "age": 41,
+    "address": {
+        "street": "Jerry Creek",
+        "city": "West Coltonburgh",
+        "state": "New York",
+        "zip": "57781"
+    },
+    "contact": {
+        "phone": "4248876748",
+        "servicePhone": "800406802"
+    },
+    "birthday": "1984-02-10",
+    "ip": "1.211.236.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Reflect forward radio also church. Authority yourself place establish what yard pressure. Personal teach entire hard.\nDoor week fight in which. On agree may ago may huge. School traditional mean.",
+        "bio": "Claim industry force generation station reach. Face and street special simple drug conference.\nSong require five national war. Then foot meeting entire."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
