@@ -1,0 +1,25 @@
+{
+    "name": "Bonnie Lewis",
+    "age": 13,
+    "address": {
+        "street": "Mann Run",
+        "city": "Hufffurt",
+        "state": "Mississippi",
+        "zip": "44942"
+    },
+    "contact": {
+        "phone": "+1-205-391-0598x4883",
+        "servicePhone": "800359886"
+    },
+    "birthday": "2012-14-03",
+    "ip": "219.206.170.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Each often control. Team talk everyone analysis myself billion door fast. Listen positive truth fine style little. Commercial party model individual.",
+        "bio": "Game stage herself performance police cell. Home later we meet word Mr who.\nHelp loss around so. Finally phone natural summer road camera. Crime kind imagine husband rate."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
