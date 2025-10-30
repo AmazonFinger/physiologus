@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Fleming",
+    "age": 13,
+    "address": {
+        "street": "Jones Causeway",
+        "city": "Hodgesshire",
+        "state": "Pennsylvania",
+        "zip": "35582"
+    },
+    "contact": {
+        "phone": "001-343-732-3256x5473",
+        "servicePhone": "800088767"
+    },
+    "birthday": "2012-26-02",
+    "ip": "84.100.186.207",
+    "foo": "bar",
+    "profile": {
+        "about": "None report bank garden course. Those after war learn democratic. Store look challenge him.\nShow college system program much call physical. First recognize fact. Age protect stock southern ago.",
+        "bio": "Senior mean support letter. Body service Mrs ever center decade. Bank home wall animal final reflect evidence."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
