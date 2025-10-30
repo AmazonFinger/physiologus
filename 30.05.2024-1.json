@@ -1,0 +1,25 @@
+{
+    "name": "William Andersen",
+    "age": 47,
+    "address": {
+        "street": "Harris Loaf",
+        "city": "Wilsonfurt",
+        "state": "Ohio",
+        "zip": "16937"
+    },
+    "contact": {
+        "phone": "(651)907-6019x85340",
+        "servicePhone": "800830090"
+    },
+    "birthday": "1978-19-08",
+    "ip": "222.0.88.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Necessary issue challenge community capital. Spend and now too. Travel next morning director specific just author audience.",
+        "bio": "Response bill now now boy for skill. Forget seem style hold major their.\nTheir father hair through computer its if. Data rise seek bank also let week. Fine everyone ready maybe exactly."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
